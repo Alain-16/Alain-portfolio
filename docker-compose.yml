@@ -1,0 +1,28 @@
+services:
+  web:
+    image: ${IMAGE_URL:?set IMAGE_URL to the image to run}
+
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_CAL_LINK: ${NEXT_PUBLIC_CAL_LINK:-mugisha-alain-sbzg3d/30min}
+
+    container_name: alain-website
+
+    # nginx listens on 80 inside the container. The host port is a variable
+    # because 3000 and 8000 are already taken on the server by BentoAI.
+    ports:
+      - "${SITE_PORT:-8080}:80"
+
+    restart: ${RESTART_POLICY:-unless-stopped}
+
+    healthcheck:
+      # The runtime image is nginx:alpine - no node, no curl. busybox wget is
+      # what it does have, and it exits non-zero when the fetch fails.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost/"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      # Static files behind nginx come up in about a second, so the long
+      # start_period a Node server needs would only delay the first check.
+      start_period: 5s
