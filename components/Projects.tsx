@@ -37,6 +37,68 @@ export default function Projects() {
           <article className="card proj-featured tilt reveal" data-d="1">
             <div className="featured-inner">
               <div>
+                <span className="ctx">Ecommerce</span>
+                <h3>Bento AI</h3>
+                <p className="desc">
+                  AI is driving a very impactful growth in different industries
+                  because of its capabilities of handling manual workflows and
+                  letting humans focus more on the end goal and decisions. This
+                  made me do some research on one question: How can AI be
+                  leveraged in the ecommerce and online shopping industry? That
+                  is when I got the idea of building Bento AI, an AI shopping
+                  platform designed to help people shop based on what they want
+                  to accomplish, instead of requiring them to already know
+                  exactly which products to search for.
+                </p>
+                <div className="metric-row">
+                  <div className="metric">
+                    <span className="big">99%</span>
+                    <span className="small">
+                      efficient
+                      <br />
+                      product search
+                    </span>
+                  </div>
+                  <div className="metric">
+                    <span className="big">80%</span>
+                    <span className="small">
+                      faster
+                      <br />
+                      product evaluation
+                    </span>
+                  </div>
+                </div>
+                <div className="stack">
+                  <span className="pill">Python|FastAPI</span>
+                  <span className="pill">LangChain</span>
+                  <span className="pill">NextJS</span>
+
+                  <span className="pill">Anthropic SDK</span>
+                </div>
+                <a
+                  className="view"
+                  href={GITHUB_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View details <ViewArrow />
+                </a>
+              </div>
+              <div className="featured-visual has-img">
+                <Image
+                  src="/missionpage.png"
+                  alt="School Accreditation Platform interface"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 40vw"
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
+            </div>
+          </article>
+
+          <article className="card proj-featured tilt reveal" data-d="1">
+            <div className="featured-inner">
+              <div>
                 <span className="ctx">Health sector</span>
                 <h3>TrueNorth-AI</h3>
                 <p className="desc">
