@@ -529,6 +529,7 @@ body.menu-open .mobile-menu {
   flex-wrap: wrap;
   gap: 14px;
   margin-top: 38px;
+  margin-bottom: 32px;
 }
 
 /* ticker */
@@ -994,9 +995,11 @@ body.menu-open .mobile-menu {
 .featured-visual.has-img {
   background: var(--surface);
 }
+
 .featured-visual.has-img img {
   z-index: 0;
 }
+
 .featured-visual.has-img::after {
   content: "";
   position: absolute;

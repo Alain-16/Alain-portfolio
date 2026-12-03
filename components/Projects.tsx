@@ -37,57 +37,141 @@ export default function Projects() {
           <article className="card proj-featured tilt reveal" data-d="1">
             <div className="featured-inner">
               <div>
-                <span className="ctx">Ecommerce</span>
-                <h3>Bento AI</h3>
+                <span className="ctx">
+                  AI Engineering · Pharmaceutical Compliance
+                </span>
+
+                <h3>Pharmaceutical Document Intelligence System</h3>
+
                 <p className="desc">
-                  AI is driving a very impactful growth in different industries
-                  because of its capabilities of handling manual workflows and
-                  letting humans focus more on the end goal and decisions. This
-                  made me do some research on one question: How can AI be
-                  leveraged in the ecommerce and online shopping industry? That
-                  is when I got the idea of building Bento AI, an AI shopping
-                  platform designed to help people shop based on what they want
-                  to accomplish, instead of requiring them to already know
-                  exactly which products to search for.
+                  Designed and developed an AI-powered document intelligence
+                  system to simplify the review of complex pharmaceutical
+                  supplier and compliance documents. The platform combines
+                  document segmentation, intelligent classification, structured
+                  information extraction, and automated compliance checks to
+                  identify outdated records and critical information. A
+                  RAG-powered assistant enables natural-language queries,
+                  helping teams retrieve relevant information and review
+                  documents more efficiently.
                 </p>
+
                 <div className="metric-row">
                   <div className="metric">
-                    <span className="big">99%</span>
+                    <span className="big">3</span>
                     <span className="small">
-                      efficient
+                      intelligent processing
                       <br />
-                      product search
+                      stages
                     </span>
                   </div>
-                  <div className="metric">
-                    <span className="big">80%</span>
-                    <span className="small">
-                      faster
-                      <br />
-                      product evaluation
-                    </span>
-                  </div>
-                </div>
-                <div className="stack">
-                  <span className="pill">Python|FastAPI</span>
-                  <span className="pill">LangChain</span>
-                  <span className="pill">NextJS</span>
 
-                  <span className="pill">Anthropic SDK</span>
+                  <div className="metric">
+                    <span className="big">RAG</span>
+                    <span className="small">
+                      source-grounded
+                      <br />
+                      document search
+                    </span>
+                  </div>
                 </div>
+
+                <div className="stack">
+                  <span className="pill">Python / FastAPI</span>
+                  <span className="pill">LangChain</span>
+                  <span className="pill">PostgreSQL</span>
+                  <span className="pill">LLMs & RAG</span>
+                  <span className="pill">Document Intelligence</span>
+                  <span className="pill">AI Agents</span>
+                </div>
+
                 <a
                   className="view"
-                  href={GITHUB_URL}
+                  href="https://doc-checker.alain250.ca/login?next=%2Foverview"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   View details <ViewArrow />
                 </a>
               </div>
+
+              <div className="featured-visual has-img">
+                <Image
+                  src="/doc-checker.png"
+                  alt="Pharmaceutical Document Intelligence System interface"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 40vw"
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
+            </div>
+          </article>
+
+          <article className="card proj-featured tilt reveal" data-d="1">
+            <div className="featured-inner">
+              <div>
+                <span className="ctx">
+                  AI Engineering · E-Commerce Innovation
+                </span>
+
+                <h3>Bento AI — Intelligent Shopping Platform</h3>
+
+                <p className="desc">
+                  Traditional online shopping expects customers to know exactly
+                  what products they need, often requiring hours of research,
+                  comparisons, and budget planning. Bento AI reimagines this
+                  experience around shopping goals rather than product searches.
+                  I designed a multi-agent shopping platform where users
+                  describe what they want to accomplish, and specialized AI
+                  agents interpret their requirements, discover and evaluate
+                  relevant products, and recommend personalized combinations
+                  through a budget-aware Smart Basket. The goal is to transform
+                  fragmented product research into an intelligent, goal-driven
+                  shopping experience.
+                </p>
+
+                <div className="metric-row">
+                  <div className="metric">
+                    <span className="big">3</span>
+                    <span className="small">
+                      specialized
+                      <br />
+                      AI agents
+                    </span>
+                  </div>
+
+                  <div className="metric">
+                    <span className="big">Smart</span>
+                    <span className="small">
+                      budget-aware
+                      <br />
+                      basket planning
+                    </span>
+                  </div>
+                </div>
+
+                <div className="stack">
+                  <span className="pill">Python / FastAPI</span>
+                  <span className="pill">Next.js / TypeScript</span>
+                  <span className="pill">PostgreSQL</span>
+                  <span className="pill">Multi-Agent AI</span>
+                  <span className="pill">Anthropic SDK</span>
+                  <span className="pill">Product Evaluation</span>
+                </div>
+
+                <a
+                  className="view"
+                  href="https://bento.alain250.ca/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View details <ViewArrow />
+                </a>
+              </div>
+
               <div className="featured-visual has-img">
                 <Image
                   src="/missionpage.png"
-                  alt="School Accreditation Platform interface"
+                  alt="Bento AI mission-based shopping platform interface"
                   fill
                   sizes="(max-width: 900px) 100vw, 40vw"
                   style={{ objectFit: "cover" }}
@@ -158,36 +242,50 @@ export default function Projects() {
           <article className="card proj-featured tilt reveal" data-d="1">
             <div className="featured-inner">
               <div>
-                <span className="ctx">Government of Rwanda</span>
-                <h3>School Accreditation Platform</h3>
+                <span className="ctx">Government of Rwanda · NESA</span>
+
+                <h3>
+                  National School Inspection & Quality Assurance Platform
+                  (QAMIS)
+                </h3>
+
                 <p className="desc">
-                  End-to-end digital accreditation with automated certificate
-                  issuance — replacing a slow, manual approval chain with a
-                  reliable pipeline.
+                  Helped engineer a national education quality assurance
+                  platform that transformed manual school inspections into
+                  streamlined digital workflows. The system automates inspector
+                  assignments, assessments, approval processes, and reporting
+                  while providing data-driven insights to help education
+                  authorities monitor school performance, identify challenges,
+                  and make informed decisions.
                 </p>
+
                 <div className="metric-row">
-                  <div className="metric">
-                    <span className="big">99%</span>
-                    <span className="small">
-                      notification
-                      <br />
-                      delivery rate
-                    </span>
-                  </div>
                   <div className="metric">
                     <span className="big">50%</span>
                     <span className="small">
-                      faster
+                      faster inspection
                       <br />
-                      processing time
+                      processing
+                    </span>
+                  </div>
+
+                  <div className="metric">
+                    <span className="big">20+</span>
+                    <span className="small">
+                      inspection forms
+                      <br />
+                      digitized
                     </span>
                   </div>
                 </div>
+
                 <div className="stack">
-                  <span className="pill">Java|Springboot</span>
-                  <span className="pill">Automated Certs</span>
-                  <span className="pill">NextJS</span>
+                  <span className="pill">Java / Spring Boot</span>
+                  <span className="pill">PostgreSQL</span>
+                  <span className="pill">Workflow Automation</span>
+                  <span className="pill">Analytics & Reporting</span>
                 </div>
+
                 <a
                   className="view"
                   href={GITHUB_URL}
@@ -197,66 +295,11 @@ export default function Projects() {
                   View details <ViewArrow />
                 </a>
               </div>
+
               <div className="featured-visual has-img">
                 <Image
-                  src="/schoolaccredidation.png"
-                  alt="School Accreditation Platform interface"
-                  fill
-                  sizes="(max-width: 900px) 100vw, 40vw"
-                  style={{ objectFit: "cover" }}
-                />
-              </div>
-            </div>
-          </article>
-
-          {/* FEATURED — QAMIS */}
-          <article className="card proj-featured tilt reveal">
-            <div className="featured-inner">
-              <div>
-                <span className="ctx">Government of Rwanda · NESA</span>
-                <h3>QAMIS — National Education Quality Assurance</h3>
-                <p className="desc">
-                  A nationwide quality-assurance platform that moved school
-                  inspections off paper and online with offline-first sync so
-                  inspectors in rural areas keep working without connectivity.
-                </p>
-                <div className="metric-row">
-                  <div className="metric">
-                    <span className="big">500+</span>
-                    <span className="small">
-                      schools
-                      <br />
-                      deployed across
-                    </span>
-                  </div>
-                  <div className="metric">
-                    <span className="big">50%</span>
-                    <span className="small">
-                      faster
-                      <br />
-                      inspection processing
-                    </span>
-                  </div>
-                </div>
-                <div className="stack">
-                  <span className="pill">DHIS2</span>
-                  <span className="pill">Custom Dashboards</span>
-                  <span className="pill">KPI Engine</span>
-                  <span className="pill">Offline-First Sync</span>
-                </div>
-                <a
-                  className="view"
-                  href={GITHUB_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View details <ViewArrow />
-                </a>
-              </div>
-              <div className="featured-visual">
-                <Image
-                  src="/qamisDash.png"
-                  alt="Digital room dashboard"
+                  src="/schoolaccreditation.png"
+                  alt="QAMIS national school inspection and quality assurance platform"
                   fill
                   sizes="(max-width: 900px) 100vw, 40vw"
                   style={{ objectFit: "cover" }}

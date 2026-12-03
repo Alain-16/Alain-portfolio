@@ -17,20 +17,20 @@ export default function Hero() {
           requirements.
         </span>
         <h1>
-          From scattered processes to{" "}
-          <span className="hl">systems people actually use.</span>
+          From complex business challenges to{" "}
+          <span className="hl">intelligent systems that make a difference</span>
         </h1>
         <p className="hero-lead">
-          I turn complex workflows into <b>reliable platforms</b>,{" "}
-          <b>backend systems</b>, <b>business-insight dashboards</b> and{" "}
-          <b>AI systems</b>.
+          I partner with businesses to design and implement AI-powered and
+          custom hardware and software systems that simplify operations, connect
+          information, and help teams work more efficiently.
         </p>
         <div className="sub">
-          <span>Software Engineer</span>
+          <span>AI Engineer</span>
           <span>Healthcare IT</span>
           <span>Government Platforms</span>
           <span>Data Systems</span>
-          <span>AI Systems</span>
+          <span>IoT Systems</span>
         </div>
         <div className="hero-cta">
           <a href="#projects" className="btn btn-primary">
@@ -46,7 +46,7 @@ export default function Hero() {
             </svg>
           </a>
           <a
-            href="https://drive.google.com/file/d/1X8YN9WkWmRCamZByEXmOMVsa0YTlCnav/view?usp=sharing"
+            href="https://drive.google.com/file/d/1DgCiHxLOzK9zc9_007HY7BuJwIAmjtud/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-ghost"

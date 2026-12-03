@@ -21,21 +21,28 @@ export default function About() {
         <div className="about-bio">
           <span className="eyebrow reveal">About</span>
           <p className="lead reveal" data-d="1">
-            I&apos;m a software engineer who builds{" "}
-            <b>mission-critical platforms</b> across different sectors that
-            professionals depend on every day.
+            I build intelligent software, hardware, data systems, and AI-powered
+            solutions that solve complex business problems, automate workflows,
+            and help organizations make smarter decisions.
           </p>
+
           <p className="reveal" data-d="2">
-            Over 3+ years I&apos;ve shipped production systems across 4+
-            countries from national education-governance platforms in Rwanda to
-            multi-country EMR rollouts in Rwanda, Botswana and Guatemala. The
-            thread through all of it: digitizing manual workflows, making
-            governance data-driven, standing up healthcare infrastructure from
-            scratch and Integrating AI to reduce human errors.
+            Over the past 4+ years, I&apos;ve helped build and deploy enterprise
+            systems across government, education, and healthcare — from
+            Rwanda&apos;s national school inspection and quality assurance
+            platform to electronic health record implementations in Rwanda,
+            Botswana, and Guatemala. Across these projects, my focus has been
+            turning complex, manual processes into reliable digital systems that
+            connect people, streamline operations, and enable better decisions.
           </p>
+
           <p className="reveal" data-d="2">
-            Now base in canada, I&apos;m bringing that international,
-            high-stakes production experience into the Canadian tech market.
+            Today, based in Canada, I bring that international experience into
+            software&hardware engineering, data engineering, and applied AI. I
+            combine production software expertise with intelligent automation to
+            help organizations modernize their operations, connect fragmented
+            systems, and turn ambitious ideas into practical, scalable
+            solutions.
           </p>
 
           <div className="badges reveal" data-d="3">
@@ -46,7 +53,7 @@ export default function About() {
               <span className="b-dot"></span> AWS Solution Architect
             </span>
             <span className="badge">
-              <span className="b-dot"></span> IBM Certified
+              <span className="b-dot"></span> IBM data analyst Certified
             </span>
             <span className="badge">
               <span className="b-dot"></span> Microsoft Azure
@@ -60,7 +67,7 @@ export default function About() {
             </div>
             <div>
               <span className="k">Experience</span>
-              <span className="v">3+ Years Production</span>
+              <span className="v">4+ Years Production</span>
             </div>
             <div>
               <span className="k">Sectors</span>
